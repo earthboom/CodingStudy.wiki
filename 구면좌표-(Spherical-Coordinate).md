@@ -6,4 +6,31 @@
 선분 OQ가 x축 양의 방향과 이루는 각의 키기를 θ
 선분 OP가 z축 양의 방향과 이루는 각의 크기를 Φ
 
-점 P의 좌표를 P(p, θ, Φ) 로 나타내는 좌표계를 **구면좌표계(Spherical Coordinate System)**이라 한다.
+점 P의 좌표를 P(p, θ, Φ) 로 나타내는 좌표계를 **구면좌표계(Spherical Coordinate System)** 이라 한다.
+
+
+![](https://user-images.githubusercontent.com/33519279/56103468-fea7e200-5f6d-11e9-8386-38d4e4f9cd32.png)
+
+선분OS 와 선분OP가 평행이므로 ∠POS = ∠OPQ = Φ 이다.
+따라서 삼각형POQ에 대해 ∠OQP = 90˚ 이므로 
+
+z = p * cosΦ
+r = p * sinΦ
+
+삼각형QOR에 대해, ∠QOR = θ, ∠QRO = 90˚ 이므로
+
+x = r * cosθ
+y = r * sinθ
+
+따라서, 다음과 같은 관계식이 가능하다.
+
+**x = r * cosθ = p * sinΦ * cosθ**
+**y = r * sinθ = p * sinΦ * sinθ**
+**z = p * cosΦ**
+
+이는 곧 **직교좌표와 구면좌표의 관계식**
+
+관계식 변형하면 다음 식을 얻을 수 있다.
+p² = x² + y² + z²
+tanθ = y / x
+tanΦ = √(x²+y²) / z
