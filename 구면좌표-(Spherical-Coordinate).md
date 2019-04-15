@@ -20,17 +20,24 @@ r = p * sinΦ
 삼각형QOR에 대해, ∠QOR = θ, ∠QRO = 90˚ 이므로
 
 x = r * cosθ
+
 y = r * sinθ
 
 따라서, 다음과 같은 관계식이 가능하다.
 
 **x = r * cosθ = p * sinΦ * cosθ**
+
 **y = r * sinθ = p * sinΦ * sinθ**
+
 **z = p * cosΦ**
+
 
 이는 곧 **직교좌표와 구면좌표의 관계식**
 
 관계식 변형하면 다음 식을 얻을 수 있다.
 p² = x² + y² + z²
+
 tanθ = y / x
+
 tanΦ = √(x²+y²) / z
+
