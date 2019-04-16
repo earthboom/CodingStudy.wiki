@@ -14,7 +14,7 @@
 
 **렌더링 파이프라인 개요**
 
-![렌더링 파이프라인 Rendering Pipeline](https://user-images.githubusercontent.com/33519279/56175868-003bdd80-6034-11e9-9637-61e9a3f82cef.png)
+![렌더링 파이프라인 Rendering Pipeline](![](https://user-images.githubusercontent.com/33519279/56175868-003bdd80-6034-11e9-9637-61e9a3f82cef.png))
 
 
 **입력 조립기 단계 (Input assembler, IA)**
