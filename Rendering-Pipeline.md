@@ -7,7 +7,13 @@
 
 
 
-
 **5.2 모형의 표현**
 - 고형(Solid)의 3차원 모체를 삼각형 메시(mesh)로 근사(approximation)해서 표현.
 - 물체의 기본적인 구축 요소는 삼각형.
+
+
+**5.3 렌더링 파이프라인 개요**
+
+![](https://user-images.githubusercontent.com/33519279/56175868-003bdd80-6034-11e9-9637-61e9a3f82cef.png)
+
+
